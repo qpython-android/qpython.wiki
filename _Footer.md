@@ -1,0 +1,1 @@
+© QPython 2020 - https://www.qpython.org
