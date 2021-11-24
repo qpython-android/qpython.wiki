@@ -14,3 +14,4 @@ You should enable NDK with plugin and disable NDK within SKD Manager
 
 ![Disable ndk in SDK Manager](https://github.com/qpython-android/qpython.org/blob/master/qpython-docs/media/qpython-build-ndk-false.jpg?raw=true)
 
+##Supported Devices
